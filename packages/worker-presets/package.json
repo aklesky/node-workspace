@@ -35,16 +35,16 @@
         "url": "https://github.com/aklesky/node-workspace/issues"
     },
     "peerDependencies": {
-        "vite": "8.3.5",
-        "wrangler": "4.152.0"
+        "vite": "8.4.2",
+        "wrangler": "4.172.1"
     },
     "devDependencies": {
         "@aklesky/typescript-presets": "workspace:*",
-        "vite": "8.3.5",
-        "wrangler": "4.152.0"
+        "vite": "8.4.2",
+        "wrangler": "4.172.1"
     },
     "dependencies": {
         "@aklesky/vite-presets": "workspace:*",
-        "@cloudflare/vite-plugin": "1.65.0"
+        "@cloudflare/vite-plugin": "1.72.1"
     }
 }
